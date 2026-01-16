@@ -1,0 +1,15 @@
+# High-Frequency Trading Backtest Framework
+hftbacktest>=2.0.0
+
+# Core numerical computing
+numpy>=1.24.0
+
+# JIT compilation for performance
+numba>=0.58.0
+
+# Optional dependencies for data analysis and visualization
+pandas>=2.0.0
+matplotlib>=3.7.0
+
+# For data collection (optional)
+# requests>=2.31.0
